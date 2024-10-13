@@ -12,10 +12,17 @@ _Nota: Al dar clic en el ID podrá navegar a la página donde se encuentra el de
 |[HU08](https://github.com/gvillalbag94/vinillos-app-MISW/wiki/HU08)|Asociar tracks con un álbum|Como coleccionista quiero agregar tracks a un álbum para actualizar el catálogo|
 
 ### Evidencia Backlog en Projects 
-Enlace a Projects: [https://github.com/users/gvillalbag94/projects/3/views/1](https://github.com/users/gvillalbag94/projects/3/views/1)
+Enlace Backlog en Projects: [https://github.com/users/gvillalbag94/projects/3/views/1](https://github.com/users/gvillalbag94/projects/3/views/1)
 
-_Vista previa de Backlog en Projects_:
+_Vista previa del Backlog en Projects_:
 ![image](https://github.com/user-attachments/assets/29f67043-ae74-4a2b-8b81-01eb729d0f8f)
+
+### Evidencia Tareas Inception en Projects 
+Enlace Tareas Inception en Projects: [https://github.com/users/gvillalbag94/projects/3/views/1](https://github.com/users/gvillalbag94/projects/3/views/1)
+
+_Vista previa de las tareas de Inception en Projects_:
+![image](https://github.com/user-attachments/assets/5f5ff666-44e7-4c64-8c19-f5f3836eb056)
+
 
 
 ### Evidencia Reunión Semana 1
