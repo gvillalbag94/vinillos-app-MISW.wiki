@@ -11,11 +11,11 @@ _Nota: Al dar clic en el ID podrá navegar a la página donde se encuentra el de
 |[HU07](https://github.com/gvillalbag94/vinillos-app-MISW/wiki/HU07)|Crear un álbum|Como coleccionista quiero agregar un álbum al listado|
 |[HU08](https://github.com/gvillalbag94/vinillos-app-MISW/wiki/HU08)|Asociar tracks con un álbum|Como coleccionista quiero agregar tracks a un álbum para actualizar el catálogo|
 
-### Evidencia Backlog en Projects 
+### Backlog en Projects 
 Enlace Backlog en Projects: [https://github.com/users/gvillalbag94/projects/3/views/1](https://github.com/users/gvillalbag94/projects/3/views/1)
 
 
-### Evidencia Tareas Inception en Projects 
+### Tareas Inception en Projects 
 Enlace Tareas Inception en Projects: [https://github.com/users/gvillalbag94/projects/3/views/7](https://github.com/users/gvillalbag94/projects/3/views/7)
 
 
