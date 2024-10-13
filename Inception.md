@@ -14,23 +14,14 @@ _Nota: Al dar clic en el ID podrá navegar a la página donde se encuentra el de
 ### Evidencia Backlog en Projects 
 Enlace Backlog en Projects: [https://github.com/users/gvillalbag94/projects/3/views/1](https://github.com/users/gvillalbag94/projects/3/views/1)
 
-_Vista previa del Backlog en Projects_:
-![image](https://github.com/user-attachments/assets/29f67043-ae74-4a2b-8b81-01eb729d0f8f)
 
 ### Evidencia Tareas Inception en Projects 
-Enlace Tareas Inception en Projects: [https://github.com/users/gvillalbag94/projects/3/views/1](https://github.com/users/gvillalbag94/projects/3/views/1)
-
-_Vista previa de las tareas de Inception en Projects_:
-![image](https://github.com/user-attachments/assets/5f5ff666-44e7-4c64-8c19-f5f3836eb056)
-
+Enlace Tareas Inception en Projects: [https://github.com/users/gvillalbag94/projects/3/views/7](https://github.com/users/gvillalbag94/projects/3/views/7)
 
 
 ### Evidencia Reunión Semana 1
 Enlace a Bitácora Reunión Semana 1: [Bitacora_reunion_Semana1_Equipo4.pdf](https://github.com/user-attachments/files/17357310/Bitacora_reunion_Semana1_Equipo4.pdf)
 
-_Vista previa de Bitácora Reunión Semana 1_:
-
-![image](https://github.com/user-attachments/assets/002abf1f-bd37-45ea-bd60-cef789fbf6ef)
-
-
+### Wireframe de la aplicación
+Enlace al wireframe en Figma: [https://www.figma.com/proto/8LA42N5tTRXrzrJmG93MTM/Wireframe-Vinilos?node-id=5325-15332&node-type=canvas&t=0cb20i63jsVVX0sN-1&scaling=min-zoom&content-scaling=fixed&page-id=5323%3A13579&starting-point-node-id=5325%3A15332](https://www.figma.com/proto/8LA42N5tTRXrzrJmG93MTM/Wireframe-Vinilos?node-id=5325-15332&node-type=canvas&t=0cb20i63jsVVX0sN-1&scaling=min-zoom&content-scaling=fixed&page-id=5323%3A13579&starting-point-node-id=5325%3A15332)
 
