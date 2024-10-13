@@ -6,6 +6,11 @@
 |Edna Katherine Conde Vega | e.condev@uniandes.edu.co|
 |Publio Diaz Paez | p.diazp@uniandes.edu.co|
 |Santiago Patiño Hernandez | s.patino@uniandes.edu.co|
+
+### Registro de equipo y contrato
+Documento de registro de equipo y contrato: [Registro equipo y contrato.pdf](https://github.com/user-attachments/files/17357457/Registro.equipo.y.contrato.pdf)
+
+
 ## Iteraciones
 ### Inception
 |Iteración|Evidencias a encontrar|
