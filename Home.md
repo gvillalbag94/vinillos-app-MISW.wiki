@@ -7,11 +7,27 @@
 |Edna Katherine Conde Vega | e.condev@uniandes.edu.co|
 |Publio Diaz Paez | p.diazp@uniandes.edu.co|
 |Santiago Patiño Hernandez | s.patino@uniandes.edu.co|
-### Iteraciones
-* [Inception](https://github.com/gvillalbag94/vinillos-app-MISW/wiki/Inception)
-* [Sprint 1](https://github.com/gvillalbag94/vinillos-app-MISW/wiki/Sprint-1)
-* [Sprint 2](https://github.com/gvillalbag94/vinillos-app-MISW/wiki/Sprint-2)
-* [Sprint 3](https://github.com/gvillalbag94/vinillos-app-MISW/wiki/Sprint-3)
+## Iteraciones
+### Inception
+|Iteración|Evidencias a encontrar|
+|--|--|
+|[Inception](https://github.com/gvillalbag94/vinillos-app-MISW/wiki/Inception)|* [Backlog](https://github.com/gvillalbag94/vinillos-app-MISW/wiki/Inception#backlog)|
+||* [Evidencia Reunión Semana 1](https://github.com/gvillalbag94/vinillos-app-MISW/wiki/Inception#evidencia-reuni%C3%B3n-semana-1)|
+
+### Sprint 1
+|Iteración|Evidencias a encontrar|
+|--|--|
+|[Sprint 1](https://github.com/gvillalbag94/vinillos-app-MISW/wiki/Sprint-1)||
+
+### Sprint 2
+|Iteración|Evidencias a encontrar|
+|--|--|
+|[Sprint 2](https://github.com/gvillalbag94/vinillos-app-MISW/wiki/Sprint-2)||
+
+### Sprint 3
+|Iteración|Evidencias a encontrar|
+|--|--|
+| [Sprint 3](https://github.com/gvillalbag94/vinillos-app-MISW/wiki/Sprint-3)|
 
 
 
