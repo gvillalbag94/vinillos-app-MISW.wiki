@@ -1,6 +1,5 @@
 ## Welcome to the vinillos-app-MISW wiki!
-### Grupo 4
-### Equipo de trabajo 
+### Equipo de trabajo Grupo 4
 |Integrante|Correo|
 |--|--|
 |Gabriel Felipe Villalba Gil | g.villalbag@uniandes.edu.co|
