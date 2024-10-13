@@ -16,8 +16,8 @@ Documento de registro de equipo y contrato: [Registro equipo y contrato.pdf](htt
 |Iteración|Evidencias a encontrar|
 |--|--|
 |[Inception](https://github.com/gvillalbag94/vinillos-app-MISW/wiki/Inception)|* [Backlog](https://github.com/gvillalbag94/vinillos-app-MISW/wiki/Inception#backlog)|
-||* [Backlog en Projects](https://github.com/gvillalbag94/vinillos-app-MISW/wiki/Inception#evidencia-backlog-en-projects)|
-||* [Tareas Inception en Projects](https://github.com/gvillalbag94/vinillos-app-MISW/wiki/Inception#evidencia-tareas-inception-en-projects)|
+||* [Backlog en Projects](https://github.com/gvillalbag94/vinillos-app-MISW/wiki/Inception#backlog-en-projects)|
+||* [Tareas Inception en Projects](https://github.com/gvillalbag94/vinillos-app-MISW/wiki/Inception#tareas-inception-en-projects)|
 ||* [Evidencia Reunión Semana 1](https://github.com/gvillalbag94/vinillos-app-MISW/wiki/Inception#evidencia-reuni%C3%B3n-semana-1)|
 ||* [Wireframe de la aplicación](https://github.com/gvillalbag94/vinillos-app-MISW/wiki/Inception#wireframe-de-la-aplicaci%C3%B3n)
 
