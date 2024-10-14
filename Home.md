@@ -1,4 +1,3 @@
-## Welcome to the vinillos-app-MISW wiki!
 ### Equipo de trabajo Grupo 4
 |Integrante|Correo|
 |--|--|
