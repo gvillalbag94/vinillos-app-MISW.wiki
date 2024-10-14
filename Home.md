@@ -24,7 +24,7 @@ Documento de registro de equipo y contrato: [Registro equipo y contrato.pdf](htt
 ### Sprint 1
 |Iteración|Evidencias a encontrar|
 |--|--|
-|[Sprint 1](https://github.com/gvillalbag94/vinillos-app-MISW/wiki/Sprint-1)|* [Tareas Sprint 1 en Projects](https://github.com/gvillalbag94/vinillos-app-MISW/wiki/Inception#tareas-inception-en-projects)|
+|[Sprint 1](https://github.com/gvillalbag94/vinillos-app-MISW/wiki/Sprint-1)|* [Tareas Sprint 1 en Projects](https://github.com/gvillalbag94/vinillos-app-MISW/wiki/Sprint-1#tareas-sprint-1-en-projects)|
 
 ### Sprint 2
 |Iteración|Evidencias a encontrar|
