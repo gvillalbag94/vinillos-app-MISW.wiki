@@ -24,7 +24,8 @@ Documento Bitácora Reunión Semana 1: [Bitacora_reunion_Semana1_Equipo4.pdf](ht
 
 
 ### Evidencia Reunión Semana 2
-Documento Bitácora Reunión Semana 2: [Bitacora_reunion_Semana2_Equipo4.pdf](https://github.com/user-attachments/files/17448676/Bitacora_reunion_Semana2_Equipo4.pdf)
+Documento Bitácora Reunión Semana 2: [Bitacora_reunion_Semana2_Equipo4.pdf](https://github.com/user-attachments/files/17448678/Bitacora_reunion_Semana2_Equipo4.pdf)
+
 
 
 ### Wireframe de la aplicación
