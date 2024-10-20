@@ -20,9 +20,16 @@ Enlace Tareas Inception en Projects: [https://github.com/users/gvillalbag94/proj
 
 
 ### Evidencia Reunión Semana 1
-Enlace a Bitácora Reunión Semana 1: [Bitacora_reunion_Semana1_Equipo4.pdf](https://github.com/user-attachments/files/17357310/Bitacora_reunion_Semana1_Equipo4.pdf)
+Documento Bitácora Reunión Semana 1: [Bitacora_reunion_Semana1_Equipo4.pdf](https://github.com/user-attachments/files/17357310/Bitacora_reunion_Semana1_Equipo4.pdf)
+
+
+### Evidencia Reunión Semana 2
+Documento Bitácora Reunión Semana 2: [Bitacora_reunion_Semana2_Equipo4.pdf](https://github.com/user-attachments/files/17448676/Bitacora_reunion_Semana2_Equipo4.pdf)
+
 
 ### Wireframe de la aplicación
 Enlace al wireframe en Figma: https://www.figma.com/design/8LA42N5tTRXrzrJmG93MTM/Wireframe-Vinilos?node-id=5325-15332&t=03IBpuWlPuEwqMJ4-1
 
 Enlace Figma ejecución: https://www.figma.com/proto/8LA42N5tTRXrzrJmG93MTM/Wireframe-Vinilos?node-id=5325-15332&node-type=canvas&t=0cb20i63jsVVX0sN-1&scaling=min-zoom&content-scaling=fixed&page-id=5323%3A13579&starting-point-node-id=5325%3A15332
+
+
