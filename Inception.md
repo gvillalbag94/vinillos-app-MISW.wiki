@@ -24,4 +24,5 @@ Enlace a Bitácora Reunión Semana 1: [Bitacora_reunion_Semana1_Equipo4.pdf](htt
 
 ### Wireframe de la aplicación
 Enlace al wireframe en Figma: https://www.figma.com/design/8LA42N5tTRXrzrJmG93MTM/Wireframe-Vinilos?node-id=5325-15332&t=03IBpuWlPuEwqMJ4-1
+
 Enlace Figma ejecución: https://www.figma.com/proto/8LA42N5tTRXrzrJmG93MTM/Wireframe-Vinilos?node-id=5325-15332&node-type=canvas&t=0cb20i63jsVVX0sN-1&scaling=min-zoom&content-scaling=fixed&page-id=5323%3A13579&starting-point-node-id=5325%3A15332
