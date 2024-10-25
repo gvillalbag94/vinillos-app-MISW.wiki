@@ -34,7 +34,7 @@ Cada una de las actividades fue realizada por el equipo de trabajo. Cada integra
 
 La comunicación del equipo y el compromiso individual son elementos relevantes a resaltar como aspectos positivos de la dinámica de trabajo.
 
-No se identificar problemas que dificultaran la entrega, pero se proponen algunos compromisos para mejorar el trabajo en las próximas iteraciones. Se propone tomar decisiones en consenso, organizar de buena forma el tiempo para aprovechar los espacios de trabajo grupal y el esfuerzo como equipo, además de desarrollar el proyecto siguiendo una guía para entregar código uniforme.
+No se identificaron problemas que dificultaran la entrega, pero se proponen algunos compromisos para mejorar el trabajo en las próximas iteraciones. Se propone tomar decisiones en consenso, organizar de buena forma el tiempo para aprovechar los espacios de trabajo grupal y el esfuerzo como equipo, además de desarrollar el proyecto siguiendo una guía para entregar código uniforme.
 
 Finalmente, se identificaron algunas acciones de mejora relacionadas con la revisión de pull request y la confirmación del detalle de las actividades mediante la información compartida en las sesiones sincrónicas.
 
