@@ -24,3 +24,24 @@ Enlace Tareas Sprint 1 en Projects: [https://github.com/users/gvillalbag94/proje
 
 ### Evidencia Reunión Semana 3
 Documento Bitácora Reunión Semana 3: [Bitacora_reunion_Semana3_Equipo4.pdf](https://github.com/user-attachments/files/17526612/Bitacora_reunion_Semana3_Equipo4.pdf)
+
+### Retrospectiva iteración Inception
+***Texto retrospectivo que describe el comportamiento del equipo durante Inception:***
+
+La iteración Inception tenía por objetivo definir el espacio de reunión semanal, crear el repositorio en GitHub, crear las secciones para cada iteración en la wiki del repositorio, crear el backlog de producto, configurar los milestones y el tablero con las tareas y sus respectivas columnas y crear el prototipo digital con la UI  de las ocho historias de usuario. 
+
+Cada una de las actividades fue realizada por el equipo de trabajo. Cada integrante desarrolló diferentes tareas que permitieron el cumplimiento de la iteración. 
+
+La comunicación del equipo y el compromiso individual son elementos relevantes a resaltar como aspectos positivos de la dinámica de trabajo.
+
+No se identificar problemas que dificultaran la entrega, pero se proponen algunos compromisos para mejorar el trabajo en las próximas iteraciones. Se propone tomar decisiones en consenso, organizar de buena forma el tiempo para aprovechar los espacios de trabajo grupal y el esfuerzo como equipo, además de desarrollar el proyecto siguiendo una guía para entregar código uniforme.
+
+Finalmente, se identificaron algunas acciones de mejora relacionadas con la revisión de pull request y la confirmación del detalle de las actividades mediante la información compartida en las sesiones sincrónicas.
+
+***Imagen Starfish***
+![Starfish-Retrospectiva_INCEPTION - Estrella de mar](https://github.com/user-attachments/assets/9778995d-a6cf-40e3-baae-b0473843e129)
+![Starfish-Retrospectiva_INCEPTION - Marco 1](https://github.com/user-attachments/assets/f7ba69b8-fcab-4df1-99e7-4ffbbc015321)
+
+
+
+Enlace a MIRO: [https://miro.com/app/board/uXjVLP2vY2w=/?share_link_id=836562037137](https://miro.com/app/board/uXjVLP2vY2w=/?share_link_id=836562037137)
