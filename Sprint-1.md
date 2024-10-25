@@ -1,4 +1,4 @@
-### Tareas Sprint 1 en Projects 
+## Tareas Sprint 1 en Projects 
 
 Enlace Tareas Sprint 1 en Projects: [https://github.com/users/gvillalbag94/projects/3/views/8](https://github.com/users/gvillalbag94/projects/3/views/8)
 
@@ -22,10 +22,10 @@ Enlace Tareas Sprint 1 en Projects: [https://github.com/users/gvillalbag94/proje
 |HU02-007 | ⁠Generar evidencia de que las pruebas unitarias cubren todo el código desarrollado para la funcionalidad HU02.| @santiago-patino |
 
 
-### Evidencia Reunión Semana 3
+## Evidencia Reunión Semana 3
 Documento Bitácora Reunión Semana 3: [Bitacora_reunion_Semana3_Equipo4.pdf](https://github.com/user-attachments/files/17526612/Bitacora_reunion_Semana3_Equipo4.pdf)
 
-### Retrospectiva iteración Inception
+## Retrospectiva iteración Inception
 ***Texto retrospectivo que describe el comportamiento del equipo durante Inception:***
 
 La iteración Inception tenía por objetivo definir el espacio de reunión semanal, crear el repositorio en GitHub, crear las secciones para cada iteración en la wiki del repositorio, crear el backlog de producto, configurar los milestones y el tablero con las tareas y sus respectivas columnas y crear el prototipo digital con la UI  de las ocho historias de usuario. 
