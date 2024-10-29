@@ -1,1 +1,1 @@
-### Diseño arquitectónico del sistema 
+## Diseño arquitectónico del sistema 
