@@ -25,6 +25,11 @@ Enlace Tareas Sprint 1 en Projects: [https://github.com/users/gvillalbag94/proje
 ## Evidencia Reunión Semana 3
 Documento Bitácora Reunión Semana 3: [Bitacora_reunion_Semana3_Equipo4.pdf](https://github.com/user-attachments/files/17526612/Bitacora_reunion_Semana3_Equipo4.pdf)
 
+## Evidencia Reunión Semana 4
+Documento Bitácora Reunión Semana 4: 
+[Bitacora_reunion_Semana4_Equipo4.pdf](https://github.com/user-attachments/files/17580807/Bitacora_reunion_Semana4_Equipo4.pdf)
+
+
 ## Retrospectiva iteración Inception
 ***Texto retrospectivo que describe el comportamiento del equipo durante Inception:***
 
