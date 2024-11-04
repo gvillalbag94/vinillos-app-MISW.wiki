@@ -62,5 +62,6 @@ Enlace a MIRO: [https://miro.com/app/board/uXjVLP2vY2w=/?share_link_id=836562037
 [Plan de pruebas E4.pdf](https://github.com/user-attachments/files/17612525/Plan.de.pruebas.E4.pdf)
 
 * Documento de resultados de Pruebas exploratorias: 
-[E4_Inventario_Pruebas_Manuales_Sprint1.xlsx](https://github.com/user-attachments/files/17612737/E4_Inventario_Pruebas_Manuales_Sprint1.xlsx)
+[E4_Inventario_Pruebas_Manuales_Sprint1.xlsx](https://github.com/user-attachments/files/17613258/E4_Inventario_Pruebas_Manuales_Sprint1.xlsx)
+
 
