@@ -60,6 +60,7 @@ Enlace a MIRO: [https://miro.com/app/board/uXjVLP2vY2w=/?share_link_id=836562037
 ## Estrategia de pruebas
  * Documento de Estrategia de pruebas y resultados obtenidos: 
 [Plan de pruebas E4.pdf](https://github.com/user-attachments/files/17612525/Plan.de.pruebas.E4.pdf)
+
 * Documento de resultados de Pruebas exploratorias: 
-[Inventario_Pruebas Manuales Sprint 1_E4.xlsx](https://github.com/user-attachments/files/17612526/Inventario_Pruebas.Manuales.Sprint.1_E4.xlsx)
+[E4_Inventario_Pruebas_Manuales_Sprint1.xlsx](https://github.com/user-attachments/files/17612737/E4_Inventario_Pruebas_Manuales_Sprint1.xlsx)
 
