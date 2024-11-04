@@ -53,7 +53,8 @@ Enlace a MIRO: [https://miro.com/app/board/uXjVLP2vY2w=/?share_link_id=836562037
 
 ## Arquitectura de la aplicación 
 * Documento de Arquitectura de la aplicación: 
-[Sprint1-Grupo4-Arquitectura.pdf](https://github.com/user-attachments/files/17612521/Sprint1-Grupo4-Arquitectura.pdf)
+[Sprint1-Grupo4-Arquitectura.pdf](https://github.com/user-attachments/files/17612727/Sprint1-Grupo4-Arquitectura.pdf)
+
 
 ## Estrategia de pruebas
  * Documento de Estrategia de pruebas y resultados obtenidos: 
