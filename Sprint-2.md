@@ -27,3 +27,46 @@ Enlace Tareas Sprint 2 en Projects: [https://github.com/users/gvillalbag94/proje
 |HU05-005 | ⁠⁠Desarrollar las pruebas unitarias que validen que si se pueda listar todos los coleccionistas que hay en la plataforma| @gvillalbag94 |
 |HU05-006 | ⁠⁠Crear la documentación en el código para la funcionalidad de la HU05| @ekcondev |
 |HU05-007 | ⁠Generar evidencia de que las pruebas unitarias cubren todo el código desarrollado para la funcionalidad HU05.| @santiago-patino |
+
+
+## Evidencia Reunión Semana 5
+Documento Bitácora Reunión Semana 5: 
+[Bitacora_reunion_Semana5_Equipo4.pdf](https://github.com/user-attachments/files/17690194/Bitacora_reunion_Semana5_Equipo4.pdf)
+
+
+## Evidencia Reunión Semana 6
+Documento Bitácora Reunión Semana 6: 
+
+
+
+## Retrospectiva iteración Sprint 1
+***Texto retrospectivo que describe el comportamiento del equipo durante el Sprint 1:***
+
+El Sprint 1 tenía por objetivo realizar el desarrollo de las dos primeras historias de usuario HU01 "Consultar catálogo de álbumes" y HU02 "Consultar la información detallada de un álbum".
+
+Cada una de las actividades fue realizada por el equipo de trabajo. Cada integrante desarrolló diferentes tareas que permitieron el cumplimiento de la iteración.
+
+El compromiso individual, la actitud de colaboración y la asistencia a las reuniones del equipo y son elementos relevantes a resaltar como aspectos positivos de la dinámica de trabajo.
+
+No se identificaron problemas que dificultaran la entrega, pero se proponen algunos compromisos para mejorar el trabajo para el Sprint 2 y el Sprint 3. Se propone mantener la calidad del trabajo desarrollado, mantener el compromiso individual y la revisión de los criterios de aceptación de cada actividad.
+
+Finalmente, se identificaron algunas acciones de mejora relacionadas con la integración de las actividades previamente para evitar dificultades al hacerlo todo cerca de la fecha y hora límite de entrega. Se propone también aprovechar de mejor manera el horario de atención de los tutores y también revisar a detalle el contraste entre el código y el diseño definido en Figma para asegurar el cumplimiento de la propuesta definida.
+
+***Imagen DAKI***
+
+![Restrospectiva-Sprint1-E4 - Marco 3](https://github.com/user-attachments/assets/f7ff8404-e32b-4bb9-b7ce-b56a58c977bc)
+![Restrospectiva-Sprint1-E4 - Marco 1](https://github.com/user-attachments/assets/3c32651d-0e13-4647-a519-3b15a18e36c5)
+
+Enlace a MIRO: [https://miro.com/welcomeonboard/SnBhWmdraGVMMlRlOUZFWHZUQWtibFhXM2ZDaHFDSGZTV0JwMm1qYlFrMTJtNHNuYlFNV3F5cXZSQ3RVWG90OXwzNDU4NzY0NTg2MjQ0MjU5MzU4fDI=?share_link_id=294175595086](https://miro.com/welcomeonboard/SnBhWmdraGVMMlRlOUZFWHZUQWtibFhXM2ZDaHFDSGZTV0JwMm1qYlFrMTJtNHNuYlFNV3F5cXZSQ3RVWG90OXwzNDU4NzY0NTg2MjQ0MjU5MzU4fDI=?share_link_id=294175595086)
+
+
+## Arquitectura de la aplicación 
+* Documento de Arquitectura de la aplicación: 
+
+
+
+
+## Estrategia de pruebas
+ * Documento de Estrategia de pruebas y resultados obtenidos: 
+
+
