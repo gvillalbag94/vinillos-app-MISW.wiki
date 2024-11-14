@@ -39,6 +39,8 @@ Documento Bitácora Reunión Semana 6:
 [Bitacora_reunion_Semana6_Equipo4.pdf](https://github.com/user-attachments/files/17742353/Bitacora_reunion_Semana6_Equipo4.pdf)
 
 
+## Gráficas Sprint 1
+![image](https://github.com/user-attachments/assets/ca76d209-47ff-4460-8786-8a51f2d85bf3)
 
 
 ## Retrospectiva iteración Sprint 1
