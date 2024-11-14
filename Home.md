@@ -47,7 +47,8 @@ Documento de registro de equipo y contrato: [Registro equipo y contrato.pdf](htt
 |[Sprint 2](https://github.com/gvillalbag94/vinillos-app-MISW/wiki/Sprint-2)|* [Tareas Sprint 2 en Projects](https://github.com/gvillalbag94/vinillos-app-MISW/wiki/Sprint-2#tareas-sprint-2-en-projects)|
 ||* [Evidencia Reunión Semana 5](https://github.com/gvillalbag94/vinillos-app-MISW/wiki/Sprint-2#evidencia-reuni%C3%B3n-semana-5)|
 ||* [Evidencia Reunión Semana 6](https://github.com/gvillalbag94/vinillos-app-MISW/wiki/Sprint-2#evidencia-reuni%C3%B3n-semana-6)|
-||* [Retrospectiva Sprint 1](https://github.com/gvillalbag94/vinillos-app-MISW/wiki/Sprint-2#retrospectiva-iteraci%C3%B3n-sprint-1)|
+||* [Retrospectiva Sprint 1](https://github.com/gvillalbag94/vinillos-app-MISW/wiki/Sprint-2#retrospectiva-iteraci%C3%B3n-sprint-1)|{
+||* [Gráficas Sprint 1]()|
 ||* [Arquitectura de la aplicación Sprint 2](https://github.com/gvillalbag94/vinillos-app-MISW/wiki/Sprint-2#arquitectura-de-la-aplicaci%C3%B3n)|
 ||* [Estrategia de pruebas Sprint 2](https://github.com/gvillalbag94/vinillos-app-MISW/wiki/Sprint-2#estrategia-de-pruebas)|
 
