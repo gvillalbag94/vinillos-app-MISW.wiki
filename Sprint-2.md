@@ -36,6 +36,8 @@ Documento Bitácora Reunión Semana 5:
 
 ## Evidencia Reunión Semana 6
 Documento Bitácora Reunión Semana 6: 
+[Bitacora_reunion_Semana6_Equipo4.pdf](https://github.com/user-attachments/files/17742353/Bitacora_reunion_Semana6_Equipo4.pdf)
+
 
 
 
