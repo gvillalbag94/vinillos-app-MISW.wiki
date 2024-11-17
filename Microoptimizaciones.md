@@ -91,6 +91,43 @@ While it’s not difficult to remove these unneeded lines manually, modern code 
 
 ***
 
+### issue 4
+
+Remove this commented out code.
+
+**Where is the issue?**
+
+![image](https://github.com/user-attachments/assets/b419410a-69e2-430a-bd6c-5adef99f3475)
+
+**Why is this an  issue?**
+
+Commented-out code distracts the focus from the actual executed code. It creates a noise that increases maintenance code. And because it is never executed, it quickly becomes out of date and invalid.
+
+Commented-out code should be deleted and can be retrieved from source control history if required.
+
+**How can i fix it?**
+
+Commented-out code should be deleted and can be retrieved from source control history if required.
+***
+
+### issue 5
+
+Remove this commented out code.
+
+**Where is the issue?**
+![image](https://github.com/user-attachments/assets/2033d570-904a-4d9c-9c2c-f6bc9be4f3b9)
+
+**Why is this an  issue?**
+
+Programmers should not comment out code as it bloats programs and reduces readability.
+
+Unused code should be deleted and can be retrieved from source control history if required.
+
+**How can i fix it?**
+
+Unused code should be deleted and can be retrieved from source control history if required.
+***
+
 
 
 
