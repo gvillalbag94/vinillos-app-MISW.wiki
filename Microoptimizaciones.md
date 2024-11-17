@@ -128,7 +128,54 @@ Unused code should be deleted and can be retrieved from source control history i
 Unused code should be deleted and can be retrieved from source control history if required.
 ***
 
+### issue 6
 
+Complete the task associated to this "TODO" comment.
+
+**Where is the issue?**
+
+![image](https://github.com/user-attachments/assets/8de1dcef-1b7e-4d85-b0cc-4a79ecefee88)
+
+
+**Why is this an  issue?**
+
+TODO tags are commonly used to mark places where some more code is required, but which the developer wants to implement later.
+
+Sometimes the developer will not have the time or will simply forget to get back to that tag.
+
+This rule is meant to track those tags and to ensure that they do not go unnoticed.
+
+![image](https://github.com/user-attachments/assets/043b84f0-8477-45f8-b684-887a3104dbc6)
+
+
+**How can i fix it?**
+
+This rule is meant to track those tags and to ensure that they do not go unnoticed.
+
+![image](https://github.com/user-attachments/assets/043b84f0-8477-45f8-b684-887a3104dbc6)
+
+***
+
+### issue 7
+
+Remove this commented out code.
+
+**Where is the issue?**
+
+![image](https://github.com/user-attachments/assets/5fc9b2a1-682f-47df-8aab-5cdf79f7185e)
+
+
+**Why is this an  issue?**
+
+Commented-out code distracts the focus from the actual executed code. It creates a noise that increases maintenance code. And because it is never executed, it quickly becomes out of date and invalid.
+
+Commented-out code should be deleted and can be retrieved from source control history if required.
+
+**How can i fix it?**
+
+Commented-out code should be deleted and can be retrieved from source control history if required.
+
+***
 
 
 
