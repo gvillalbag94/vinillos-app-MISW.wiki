@@ -177,6 +177,76 @@ Commented-out code should be deleted and can be retrieved from source control hi
 
 ***
 
+### issue 8
+
+Remove this unused import.
+
+**Where is the issue?**
+
+![image](https://github.com/user-attachments/assets/d328b95e-b463-4160-b098-747135c1bd23)
+
+
+**Why is this an  issue?**
+
+Unnecessary imports refer to importing types that are not used or referenced anywhere in the code.
+
+Although they don’t affect the runtime behavior of the application after compilation, removing them will:
+
+    Improve the readability and maintainability of the code.
+    Help avoid potential naming conflicts.
+    Improve the build time, as the compiler has fewer lines to read and fewer types to resolve.
+    Reduce the number of items the code editor will show for auto-completion, thereby showing fewer irrelevant suggestions.
+
+Exceptions
+
+Imports for types mentioned in KDoc are ignored.
+
+**How can i fix it?**
+
+While it’s not difficult to remove these unneeded lines manually, modern code editors support the removal of every unnecessary import with a single click from every file of the project.
+
+![image](https://github.com/user-attachments/assets/0a2c47d4-6dda-49dd-9d14-700587076cad)
+
+![image](https://github.com/user-attachments/assets/d1fe5187-7d14-40a5-842b-c86a0d44d387)
+
+
+***
+
+### issue 9
+
+Remove this unused import.
+
+**Where is the issue?**
+
+![image](https://github.com/user-attachments/assets/a8aa32d5-ee56-49e8-9d50-74db6e09a2a8)
+
+
+**Why is this an  issue?**
+
+Unnecessary imports refer to importing types that are not used or referenced anywhere in the code.
+
+Although they don’t affect the runtime behavior of the application after compilation, removing them will:
+
+    Improve the readability and maintainability of the code.
+    Help avoid potential naming conflicts.
+    Improve the build time, as the compiler has fewer lines to read and fewer types to resolve.
+    Reduce the number of items the code editor will show for auto-completion, thereby showing fewer irrelevant suggestions.
+
+Exceptions
+
+Imports for types mentioned in KDoc are ignored.
+
+**How can i fix it?**
+
+While it’s not difficult to remove these unneeded lines manually, modern code editors support the removal of every unnecessary import with a single click from every file of the projec
+
+![image](https://github.com/user-attachments/assets/be6246d8-67d6-443c-b7bb-f03674b9038b)
+
+![image](https://github.com/user-attachments/assets/9e4157bf-c250-4d95-a910-43adf04d97b4)
+
+
+***
+
 
 
 
