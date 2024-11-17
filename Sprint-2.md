@@ -72,5 +72,7 @@ Enlace a MIRO: [https://miro.com/welcomeonboard/SnBhWmdraGVMMlRlOUZFWHZUQWtibFhX
 
 ## Estrategia de pruebas
  * Documento de Estrategia de pruebas y resultados obtenidos: 
+ * Documento Inventario de pruebas manuales exploratorias Sprint 2: 
+[Inventario_Pruebas_Manuales_Sprint_2.xlsx](https://github.com/user-attachments/files/17791095/Inventario_Pruebas_Manuales_Sprint_2.xlsx)
 
 
