@@ -51,6 +51,7 @@ Documento de registro de equipo y contrato: [Registro equipo y contrato.pdf](htt
 ||* [Gráfica de velocidad Sprint 1](https://github.com/gvillalbag94/vinillos-app-MISW/wiki/Sprint-2#gr%C3%A1fica-de-velocidad-sprint-1)|
 ||* [Arquitectura de la aplicación Sprint 2](https://github.com/gvillalbag94/vinillos-app-MISW/wiki/Sprint-2#arquitectura-de-la-aplicaci%C3%B3n)|
 ||* [Estrategia de pruebas Sprint 2](https://github.com/gvillalbag94/vinillos-app-MISW/wiki/Sprint-2#estrategia-de-pruebas)|
+||* [Microoptimizaciones]()|
 
 ### Sprint 3
 |Iteración|Evidencias a encontrar|
