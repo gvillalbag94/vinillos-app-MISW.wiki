@@ -247,6 +247,36 @@ While it’s not difficult to remove these unneeded lines manually, modern code 
 
 ***
 
+### Consistency
+
+### issue 10
+
+Do not hardcode version numbers.
+
+**Where is the issue?**
+
+![image](https://github.com/user-attachments/assets/860d6447-dd89-4a18-9b77-5f6dc86f69bf)
+
+
+**Why is this an  issue?**
+
+In general hard-coded values is a well known bad practice that affects maintainability. In dependency management, this issue is even more critical because there is the risk of accidentally having different versions for the same dependency in your configuration.
+
+Keeping hard-coded dependency versions increases the cost of maintainability and complicates the update process.
+
+**How can i fix it?**
+
+There are several ways to fix it:
+
+    extract the versions in variables
+    use Spring dependency management plugin: io.spring.dependency-management
+    use centralized dependencies with [Version Catalogs](https://www.youtube.com/watch?v=WvtcCCCLfOc&list=PL0UJI1nZ56yAHv9H9kZA6vat4N1kSRGis&index=21)
+
+![image](https://github.com/user-attachments/assets/3ad932d4-9d54-4131-a570-f6be71bb4256)
+
+***
+
+
 
 
 
