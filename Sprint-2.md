@@ -74,5 +74,5 @@ Enlace a MIRO: [https://miro.com/welcomeonboard/SnBhWmdraGVMMlRlOUZFWHZUQWtibFhX
  * Documento de Estrategia de pruebas y resultados obtenidos: 
  * Documento Inventario de pruebas manuales exploratorias Sprint 2: 
 [Inventario_Pruebas_Manuales_Sprint_2.xlsx](https://github.com/user-attachments/files/17791095/Inventario_Pruebas_Manuales_Sprint_2.xlsx)
-
+ * Enlace OneDrive Documento Inventario de pruebas manuales exploratorias Sprint 2: https://uniandes-my.sharepoint.com/:x:/g/personal/p_diazp_uniandes_edu_co/EekqROAOe2hFuAL4eYGoGX8BdCx024xrYP5t0oyXSePfBA
 
