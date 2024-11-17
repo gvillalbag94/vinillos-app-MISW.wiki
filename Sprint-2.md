@@ -65,8 +65,7 @@ Enlace a MIRO: [https://miro.com/welcomeonboard/SnBhWmdraGVMMlRlOUZFWHZUQWtibFhX
 
 
 ## Arquitectura de la aplicación 
-* Documento de Arquitectura de la aplicación: 
-[Sprint2_Grupo4_Arquitectura.pdf](https://github.com/user-attachments/files/17788966/Sprint2_Grupo4_Arquitectura.pdf)
+* Documento de Arquitectura de la aplicación: [Sprint2_Grupo4_Arquitectura.pdf](https://github.com/user-attachments/files/17789111/Sprint2_Grupo4_Arquitectura.pdf)
 
 
 
