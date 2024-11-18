@@ -51,7 +51,12 @@ Gráfica de Velocidad para el Sprint 1 (incluyendo la proyección de los siguien
 
 ##  Reflexión de la estimación del Sprint 1
 Para el Sprint 1 se comprometieron 8 _story points_ de los cuales se completaron 8, lo que significa que el equipo cumplió con lo planeado en este sprint.
-La línea punteada azul indica una tendencia lineal que esperamos mantener, es decir, mantener el compromiso hacia el cumplimiento de los _story points_ planeados en el Sprint 2 y el Sprint 3. Además, para el Sprint 2 se comprometieron 13 _story points_ y para el Sprint 3 se compromertieron 19 _story points_, mostrando que el compromiso aumentará, dado que estas historias de usuario tienen una mayor complejidad. Durante el Sprint 1 el equipo adquirió experiencia para poder responder al trabajo proyectado para el Sprint 2 y el Sprint 3.
+
+La línea punteada azul indica una tendencia lineal que esperamos mantener, es decir, mantener el compromiso hacia el cumplimiento de los _story points_ planeados en el Sprint 2 y el Sprint 3. 
+
+Además, para el Sprint 2 se comprometieron 13 _story points_ y para el Sprint 3 se compromertieron 19 _story points_, mostrando que el compromiso aumentará, dado que estas historias de usuario tienen una mayor complejidad. 
+
+Durante el Sprint 1 el equipo adquirió experiencia para poder responder al trabajo proyectado para el Sprint 2 y el Sprint 3.
 
 Por otra parte, el trabajo estimado para el Sprint 1 fue el adecuado, dado que permitió al equipo adquirir experiencia y comprender todo lo que se necesitaba para cumplir con el desarrollo de cada historia de usuario.
 
