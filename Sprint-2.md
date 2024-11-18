@@ -93,5 +93,6 @@ Enlace a MIRO: [https://miro.com/welcomeonboard/SnBhWmdraGVMMlRlOUZFWHZUQWtibFhX
 [Inventario_Pruebas_Manuales_Sprint_2.xlsx](https://github.com/user-attachments/files/17791095/Inventario_Pruebas_Manuales_Sprint_2.xlsx)
  * Enlace OneDrive Documento Inventario de pruebas manuales exploratorias Sprint 2: https://uniandes-my.sharepoint.com/:x:/g/personal/p_diazp_uniandes_edu_co/EekqROAOe2hFuAL4eYGoGX8BdCx024xrYP5t0oyXSePfBA
 
-
+## Microoptimizaciones
+Enlace a la página donde se describen las microoptimizaciones realizadas y microoptimizaciones propuestas: [https://github.com/gvillalbag94/vinillos-app-MISW/wiki/Microoptimizaciones](https://github.com/gvillalbag94/vinillos-app-MISW/wiki/Microoptimizaciones)
 
