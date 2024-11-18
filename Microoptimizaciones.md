@@ -1,4 +1,13 @@
-## Microoptimizaciones
+# Microoptimizaciones
+ 
+## Microoptimizaciones realizadas
+Se incluyeron corutinas dentro de la aplicación para favorecer la concurrencia y desempeño de la aplicación, además de evitar "Application Not Responding" (ANRs). 
+
+A continuación se listan las corutinas que se incluyeron:
+
+
+## Microoptimizaciones propuestas 
+El código de la aplicación fue analizado mediante la herramienta SonarQube permitiendo identificar algunas microoptimizaciones a realizar que se presentarán a continuación.
 
 ### Adaptability
 
