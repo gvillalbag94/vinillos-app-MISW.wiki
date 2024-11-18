@@ -82,13 +82,14 @@ Enlace a MIRO: [https://miro.com/welcomeonboard/SnBhWmdraGVMMlRlOUZFWHZUQWtibFhX
 
 
 ## Arquitectura de la aplicación 
-* Documento de Arquitectura de la aplicación: [Sprint2_Grupo4_Arquitectura.pdf](https://github.com/user-attachments/files/17789111/Sprint2_Grupo4_Arquitectura.pdf)
-
-
+* Documento de Arquitectura de la aplicación: 
+[Sprint2_Grupo4_Arquitectura.pdf](https://github.com/user-attachments/files/17794223/Sprint2_Grupo4_Arquitectura.pdf)
 
 
 ## Estrategia de pruebas
- * Documento de Estrategia de pruebas y resultados obtenidos: [Sprint2_Pruebas_Vinilos_Grupo4.pdf](https://github.com/user-attachments/files/17793353/Sprint2_Pruebas_Vinilos_Grupo4.pdf)
+ * Documento de Estrategia de pruebas y resultados obtenidos: 
+[Sprint2_Pruebas_Vinilos_Grupo4.pdf](https://github.com/user-attachments/files/17794224/Sprint2_Pruebas_Vinilos_Grupo4.pdf)
+
  * Documento Inventario de pruebas manuales exploratorias Sprint 2: 
 [Inventario_Pruebas_Manuales_Sprint_2.xlsx](https://github.com/user-attachments/files/17791095/Inventario_Pruebas_Manuales_Sprint_2.xlsx)
  * Enlace OneDrive Documento Inventario de pruebas manuales exploratorias Sprint 2: https://uniandes-my.sharepoint.com/:x:/g/personal/p_diazp_uniandes_edu_co/EekqROAOe2hFuAL4eYGoGX8BdCx024xrYP5t0oyXSePfBA
