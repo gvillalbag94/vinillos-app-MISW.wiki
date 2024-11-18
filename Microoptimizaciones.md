@@ -1,9 +1,30 @@
 # Microoptimizaciones
  
 ## Microoptimizaciones realizadas
-Se incluyeron corutinas dentro de la aplicación para favorecer la concurrencia y desempeño de la aplicación, además de evitar "Application Not Responding" (ANRs). 
+Se incluyeron corutinas dentro de la aplicación para favorecer la concurrencia y desempeño de la aplicación, además de evitar "_Application Not Responding_" (ANRs). 
 
-A continuación se listan las corutinas que se incluyeron:
+A continuación se presentan los pantallazos de las clases donde se incluyeron corutinas usando _suspend_, una función que permite ejecutar funcionalidades dentro de un _scope_ de _coroutine_, lo que permite realizar tareas asíncronas o largas sin bloquear el hilo principal. Algunas de estas clases incluyen _withContext(Dispatchers.IO)_ el cual está optimizado para operaciones de entrada/salida garantizando que las operaciones dentro de este bloque no interfieran con el hilo principal, ayudando de esta forma a mantener la interfaz de usuario.
+
+![image](https://github.com/user-attachments/assets/f5bf35a8-f0bc-44eb-a6a7-3e7bde8bf245)
+
+***
+![image](https://github.com/user-attachments/assets/49d9e5df-bd05-41b1-8557-559e0132472b)
+
+***
+![image](https://github.com/user-attachments/assets/fb0ae5e0-cb40-42d3-9e5b-d9fdca5bc1cf)
+
+***
+
+También se incluyeron corutinas con _withContext(Dispatchers.Main)_ para volver al _dispatcher _principal (_Main_) para actualizar la UI con las imágenes descargadas.
+
+![image](https://github.com/user-attachments/assets/5f7bd08a-2ded-48f1-974e-c0c66e4e9d64)
+
+***
+![image](https://github.com/user-attachments/assets/edab1bf6-d341-4ea7-bfcc-64cb71929b31)
+
+
+***
+
 
 
 ## Microoptimizaciones propuestas 
