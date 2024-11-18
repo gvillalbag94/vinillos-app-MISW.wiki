@@ -42,6 +42,13 @@ Documento Bitácora Reunión Semana 6:
 ## Gráfica de velocidad Sprint 1
 ![image](https://github.com/user-attachments/assets/ca76d209-47ff-4460-8786-8a51f2d85bf3)
 
+Gráfica de Velocidad para el Sprint 1 (incluyendo la proyección de los siguientes), la cual permite evidenciar el seguimiento al trabajo comprometido o planeado y el trabajo completado o  terminado en términos de _story points_ como medida del esfuerzo. 
+
+* El eje X representa los sprints (Sprint 1, Sprint 2, Sprint 3).
+* El eje Y representa la cantidad de _story points_ (trabajo estimado en cada sprint).
+* La barra gris representa los _story points_ comprometidos (planeados al inicio del sprint).
+* La barra verde indica los _story points_ completados (trabajo finalizado al cierre del sprint).
+
 
 ## Retrospectiva iteración Sprint 1
 ***Texto retrospectivo que describe el comportamiento del equipo durante el Sprint 1:***
