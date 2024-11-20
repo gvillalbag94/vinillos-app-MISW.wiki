@@ -75,7 +75,7 @@ Enlace a MIRO: [https://miro.com/welcomeonboard/dVRJbDFYdUpvbndtdnZBVDVzdTRTVjU0
 
  * Documento Inventario de pruebas manuales exploratorias Sprint 3: 
 
- * Enlace OneDrive Documento Inventario de pruebas manuales exploratorias Sprint 2: 
+ * Enlace OneDrive Documento Inventario de pruebas manuales exploratorias Sprint 3:
 
 
 
