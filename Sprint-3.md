@@ -43,6 +43,8 @@ Documento Bitácora Reunión Semana 8:
 
 
 ## Gráfica de velocidad Sprint 2
+![image](https://github.com/user-attachments/assets/dfc9ec01-17b4-469c-bde5-a2cd7d9f856b)
+
 
 
 ##  Reflexión de la estimación del Sprint 2
