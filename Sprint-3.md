@@ -48,7 +48,13 @@ Documento Bitácora Reunión Semana 8:
 
 
 ##  Reflexión de la estimación del Sprint 2
+Para el Sprint 2 se comprometieron 13 _story points_ de los cuales se completaron 13, también se plantearon 21 tareas que permitían cumplir con las historias de usuario comprometidas y se completaron 21 tareas, lo que significa que el equipo cumplió con lo planeado en este sprint. 
 
+La línea representa el ideal que el equipo debería cumplir para la realización y completitud de tareas. 
+
+La línea naranja presenta la velocidad real con la que el equipo fue completando tareas. Esto indica que el equipo tuvo dos momentos importantes en los cuales realizó tareas. Esos momentos fueron el día 8 y el día 15, los cuales comprenden el fin de semana que es el espacio donde el equipo de trabajo puede dedicarse completamente al desarrollo de las tareas.
+
+Sin embargo, se espera que para el Sprint 3 se pueda avanzar progresivamente en las tareas para que el equipo pueda acercarse un poco más a la tendencia ideal.
 
 ## Retrospectiva iteración Sprint 2
 ***Texto retrospectivo que describe el comportamiento del equipo durante el Sprint 2:***
