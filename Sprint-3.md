@@ -43,16 +43,24 @@ Documento Bitácora Reunión Semana 8:
 
 
 ## Gráfica de velocidad Sprint 2
-![image](https://github.com/user-attachments/assets/dfc9ec01-17b4-469c-bde5-a2cd7d9f856b)
+![image](https://github.com/user-attachments/assets/b23e327c-bba5-48d1-b2d9-4207149b5d2e)
 
 
 
 ##  Reflexión de la estimación del Sprint 2
 Para el Sprint 2 se comprometieron 13 _story points_ de los cuales se completaron 13, también se plantearon 21 tareas que permitían cumplir con las historias de usuario comprometidas y se completaron 21 tareas, lo que significa que el equipo cumplió con lo planeado en este sprint. 
 
-La línea representa el ideal que el equipo debería cumplir para la realización y completitud de tareas. 
+La línea azul representa el ideal que el equipo debería cumplir para la realización y completitud de tareas. 
 
-La línea naranja presenta la velocidad real con la que el equipo fue completando tareas. Esto indica que el equipo tuvo dos momentos importantes en los cuales realizó tareas. Esos momentos fueron el día 8 y el día 15, los cuales comprenden el fin de semana que es el espacio donde el equipo de trabajo puede dedicarse completamente al desarrollo de las tareas.
+![image](https://github.com/user-attachments/assets/5550831a-86d9-4f99-a918-9603381e3075)
+
+
+La línea naranja presenta la velocidad real con la que el equipo fue completando tareas. 
+
+![image](https://github.com/user-attachments/assets/b550570e-63ee-4b32-8492-abbe33981581)
+
+
+Esto indica que el equipo tuvo dos momentos importantes en los cuales realizó tareas. Esos momentos fueron el día 8 y el día 15, los cuales comprenden el fin de semana que es el espacio donde el equipo de trabajo puede dedicarse completamente al desarrollo de las tareas.
 
 Sin embargo, se espera que para el Sprint 3 se pueda avanzar progresivamente en las tareas para que el equipo pueda acercarse un poco más a la tendencia ideal.
 
