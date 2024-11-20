@@ -28,3 +28,54 @@ Enlace Tareas Sprint 3 en Projects: [https://github.com/users/gvillalbag94/proje
 |HU08-005 | ⁠Desarrollar de pruebas unitarias que validen que un usuario coleccionista pueda agregar un track a un album| @gvillalbag94 |
 |HU08-006 | ⁠Crear la documentación en el código para la funcionalidad de la HU08| @ekcondev |
 |HU08-007 | ⁠Generar evidencia de que las pruebas unitarias cubren todo el código desarrollado para la funcionalidad HU08..| @santiago-patino |
+
+
+
+
+## Evidencia Reunión Semana 7
+Documento Bitácora Reunión Semana 7: 
+
+
+## Evidencia Reunión Semana 8
+Documento Bitácora Reunión Semana 8: 
+
+
+## Gráfica de velocidad Sprint 2
+
+
+##  Reflexión de la estimación del Sprint 2
+
+
+## Retrospectiva iteración Sprint 2
+***Texto retrospectivo que describe el comportamiento del equipo durante el Sprint 2:***
+
+El Sprint 2 tenía por objetivo realizar el desarrollo de las historias de usuario HU03 "Consultar el listado de artistas", HU04 "Consultar la información detallada de un artista" y HU05 "Consultar listado de coleccionistas".
+
+Cada una de las actividades fue realizada por el equipo de trabajo. Cada integrante desarrolló diferentes tareas que permitieron el cumplimiento de la iteración.
+
+El trabajo en equipo, el compromiso, la comunicación y la proactividad se resaltan como aspectos positivos en el desarrollo de las actividades.
+
+No se identificaron problemas que dificultaran la entrega, pero se proponen algunos compromisos para mejorar el trabajo del Sprint 3. Se propone revisar la entrega con anticipación para evitar subir las actividades cerca de la fecha límite y crear un plan de actividades que incluya responsables, tiempos y un compañero de apoyo que pueda estar aportando al trabajo realizado de forma individual.
+
+Finalmente, se identificaron algunas acciones de mejora: Crear un plan de actividades que incluya la revisión de la entrega antes de la fecha límite para poder realizar mejoras de ser necesario y trabajar en los entregables escritos a la par del desarrollo de la aplicación para asegurar que se incluyen pequeños detalles necesarios y asegurar que se cumple con los criterios de aceptación.
+
+***Imagen DAKI***
+![Restrospectiva-Sprint2-E4 - Marco 3](https://github.com/user-attachments/assets/6fdd64da-17ff-4d4e-8a22-ad3593b1ed7d)
+![Restrospectiva-Sprint2-E4 - Marco 1](https://github.com/user-attachments/assets/bc9a1919-354c-403c-9aff-15c21b2da871)
+
+
+
+Enlace a MIRO: [https://miro.com/welcomeonboard/dVRJbDFYdUpvbndtdnZBVDVzdTRTVjU0YThQMEtYYVczUXg1UnpzdS82Y2czajNpT1ZIaVM1dFM0RTk4b2VBK1F6Q0hobVpLdDE4bG1kL0g0bnhxMm5zZmw4eXlMV0tKSEhqWWQrekRHU093Z1NwcU11c0tBVlVzU0NvRXhldlchZQ==?share_link_id=885563068404](https://miro.com/welcomeonboard/dVRJbDFYdUpvbndtdnZBVDVzdTRTVjU0YThQMEtYYVczUXg1UnpzdS82Y2czajNpT1ZIaVM1dFM0RTk4b2VBK1F6Q0hobVpLdDE4bG1kL0g0bnhxMm5zZmw4eXlMV0tKSEhqWWQrekRHU093Z1NwcU11c0tBVlVzU0NvRXhldlchZQ==?share_link_id=885563068404)
+
+## Arquitectura de la aplicación 
+* Documento de Arquitectura de la aplicación: 
+
+## Estrategia de pruebas
+ * Documento de Estrategia de pruebas y resultados obtenidos: 
+
+ * Documento Inventario de pruebas manuales exploratorias Sprint 3: 
+
+ * Enlace OneDrive Documento Inventario de pruebas manuales exploratorias Sprint 2: 
+
+
+
