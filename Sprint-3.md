@@ -34,6 +34,8 @@ Enlace Tareas Sprint 3 en Projects: [https://github.com/users/gvillalbag94/proje
 
 ## Evidencia Reunión Semana 7
 Documento Bitácora Reunión Semana 7: 
+[Bitacora_reunion_Semana7_Equipo4.pdf](https://github.com/user-attachments/files/17823487/Bitacora_reunion_Semana7_Equipo4.pdf)
+
 
 
 ## Evidencia Reunión Semana 8
