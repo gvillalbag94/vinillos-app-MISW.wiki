@@ -42,8 +42,19 @@ Documento Bitácora Reunión Semana 7:
 Documento Bitácora Reunión Semana 8: 
 
 
-## Gráfica de velocidad Sprint 2
+## Gráfica de velocidad y Burndown chart Sprint 2 
 ![image](https://github.com/user-attachments/assets/84448c2e-f2a8-411b-a6ea-e41875dbd3f9)
+
+Gráfica de Velocidad para el Sprint 2 (incluyendo la proyección del Sprint 3), la cual permite evidenciar el seguimiento al trabajo comprometido o planeado y el trabajo completado o terminado en términos de _story points _como medida del esfuerzo.
+
+El eje X representa los sprints (Sprint 1, Sprint 2, Sprint 3).
+
+El eje Y representa la cantidad de _story points_ (trabajo estimado en cada sprint).
+
+La barra gris representa los _story points_ comprometidos (planeados al inicio del sprint).
+
+La barra verde indica los _story points_ completados (trabajo finalizado al cierre del sprint).
+
 
 ![image](https://github.com/user-attachments/assets/b23e327c-bba5-48d1-b2d9-4207149b5d2e)
 
@@ -65,6 +76,8 @@ La línea naranja presenta la velocidad real con la que el equipo fue completand
 Esto indica que el equipo tuvo dos momentos importantes en los cuales realizó tareas. Esos momentos fueron el día 8 y el día 15, los cuales comprenden el fin de semana que es el espacio donde el equipo de trabajo puede dedicarse completamente al desarrollo de las tareas.
 
 Sin embargo, se espera que para el Sprint 3 se pueda avanzar progresivamente en las tareas para que el equipo pueda acercarse un poco más a la tendencia ideal.
+
+Finalmente, el trabajo estimado para el Sprint 2 fue el adecuado, dado que con la experiencia adquirida en el Sprint 1, el equipo pudo obtener la experiencia necesaria para cumplir con el desarrollo de cada historia de usuario.
 
 ## Retrospectiva iteración Sprint 2
 ***Texto retrospectivo que describe el comportamiento del equipo durante el Sprint 2:***
