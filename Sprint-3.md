@@ -111,4 +111,5 @@ Enlace a MIRO: [https://miro.com/welcomeonboard/dVRJbDFYdUpvbndtdnZBVDVzdTRTVjU0
  * Enlace OneDrive Documento Inventario de pruebas manuales exploratorias Sprint 3:
 
 
-
+## Microoptimizaciones Sprint 3
+Detalle de microoptimizaciones realizadas en el Sprint 3: https://github.com/gvillalbag94/vinillos-app-MISW/wiki/Microoptimizaciones-Sprint-3
