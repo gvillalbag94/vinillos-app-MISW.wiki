@@ -104,7 +104,9 @@ Enlace a MIRO: [https://miro.com/welcomeonboard/dVRJbDFYdUpvbndtdnZBVDVzdTRTVjU0
 * Documento de Arquitectura de la aplicación: 
 
 ## Estrategia de pruebas
- * Documento de Estrategia de pruebas y resultados obtenidos: 
+ * Documento de Estrategia de pruebas y resultados obtenidos: (DOCUMENTO EN CONSTRUCCIÓN)  
+[Sprint3_Pruebas_Vinilos_Grupo4.pdf](https://github.com/user-attachments/files/17891397/Sprint3_Pruebas_Vinilos_Grupo4.pdf)
+
 
  * Documento Inventario de pruebas manuales exploratorias Sprint 3: 
 
