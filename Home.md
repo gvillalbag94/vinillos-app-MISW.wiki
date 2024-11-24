@@ -61,7 +61,7 @@ Documento de registro de equipo y contrato: [Registro equipo y contrato.pdf](htt
 ||* [Evidencia Reunión Semana 7](https://github.com/gvillalbag94/vinillos-app-MISW/wiki/Sprint-3#evidencia-reuni%C3%B3n-semana-7)|
 ||* [Evidencia Reunión Semana 8](https://github.com/gvillalbag94/vinillos-app-MISW/wiki/Sprint-3#evidencia-reuni%C3%B3n-semana-8)|
 ||* [Retrospectiva Sprint 2](https://github.com/gvillalbag94/vinillos-app-MISW/wiki/Sprint-3#retrospectiva-iteraci%C3%B3n-sprint-2)|{
-||* [Gráfica de velocidad y Burndown chart Sprint 2](https://github.com/gvillalbag94/vinillos-app-MISW/wiki/Sprint-3#retrospectiva-iteraci%C3%B3n-sprint-2)|
+||* [Gráfica de velocidad y Burndown chart Sprint 2](https://github.com/gvillalbag94/vinillos-app-MISW/wiki/Sprint-3#gr%C3%A1fica-de-velocidad-y-burndown-chart-sprint-2)|
 ||* [Reflexión de la estimación del Sprint 2](https://github.com/gvillalbag94/vinillos-app-MISW/wiki/Sprint-3#reflexi%C3%B3n-de-la-estimaci%C3%B3n-del-sprint-2)|
 ||* [Arquitectura de la aplicación Sprint 3](https://github.com/gvillalbag94/vinillos-app-MISW/wiki/Sprint-3#reflexi%C3%B3n-de-la-estimaci%C3%B3n-del-sprint-2)|
 ||* [Estrategia de pruebas Sprint 3](https://github.com/gvillalbag94/vinillos-app-MISW/wiki/Sprint-3#estrategia-de-pruebas)|
