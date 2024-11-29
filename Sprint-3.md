@@ -40,6 +40,8 @@ Documento Bitácora Reunión Semana 7:
 
 ## Evidencia Reunión Semana 8
 Documento Bitácora Reunión Semana 8: 
+[Bitacora_reunion_Semana8_Equipo4.pdf](https://github.com/user-attachments/files/17963331/Bitacora_reunion_Semana8_Equipo4.pdf)
+
 
 
 ## Gráfica de velocidad y Burndown chart Sprint 2 
