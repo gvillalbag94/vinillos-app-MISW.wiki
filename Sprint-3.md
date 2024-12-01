@@ -104,6 +104,8 @@ Enlace a MIRO: [https://miro.com/welcomeonboard/dVRJbDFYdUpvbndtdnZBVDVzdTRTVjU0
 
 ## Arquitectura de la aplicación 
 * Documento de Arquitectura de la aplicación: 
+[Sprint3-Grupo4-Arquitectura.pdf](https://github.com/user-attachments/files/17967625/Sprint3-Grupo4-Arquitectura.pdf)
+
 
 ## Estrategia de pruebas
  * Documento de Estrategia de pruebas y resultados obtenidos: (DOCUMENTO EN CONSTRUCCIÓN)  
