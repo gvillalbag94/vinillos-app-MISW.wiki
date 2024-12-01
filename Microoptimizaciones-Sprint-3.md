@@ -3,12 +3,13 @@
 
 ## Microoptimizaciones realizadas
 
-Se incluyeron DAOs (Data Access Objects) y Room dentro de la aplicación para favorecer el desempeño de la aplicación y la gestión de los datos de la aplicación.
+Se incluyeron DAOs (Data Access Objects) y Room dentro de la aplicación para favorecer el desempeño de la aplicación y la gestión de los datos de la aplicación. Una de las mejores opciones para almacenar información localmente en cachés es optar por una base de datos local. Hacer esto permite que la información en memoria sea almacenada con esquemas relacionales complejos y permite, a su vez, que el manejo de esta información esté a cargo de una tecnología sólida para bases de datos como lo es SQLite.
 
  Los DAOs proporcionan una capa de abstracción que separa la lógica de acceso a datos de la lógica de negocio. Esto facilita la organización del código y permite una mejor mantenibilidad.
 
 ![Screenshot 2024-11-30 at 9 56 02 PM](https://github.com/user-attachments/assets/e610e3fb-e0d6-4e1f-8893-1c108c602924)
 
+Adicionalmente, utilizar Room en una aplicación Android es la opción que más se ajusta al resto de la arquitectura de Jetpack, por lo que será considerablemente mucho más sencillo utilizar los mismos esquemas de información para todas las partes de la aplicación que lo requieren.
 
 Room está diseñado para manejar operaciones de base de datos de manera asíncrona. Al ejecutar consultas en hilos de fondo, se evita el bloqueo del hilo principal, lo que proporciona una experiencia de usuario fluida y receptiva. Tambien Room permite definir consultas SQL utilizando anotaciones, lo que facilita la creación de operaciones de lectura y escritura eficientes. También optimiza automáticamente las consultas para proporcionar un rendimiento más rápido.
 
