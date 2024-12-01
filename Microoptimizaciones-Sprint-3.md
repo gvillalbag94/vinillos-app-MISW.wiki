@@ -23,5 +23,5 @@ Gracias a la verificación de tipos en tiempo de compilación, Room reduce la po
 Room se integra fácilmente con LiveData y Flow, lo que permite que las aplicaciones respondan a cambios de datos de manera reactiva. Esto mejora la experiencia del usuario, ya que las interfaces se actualizan automáticamente cuando los datos cambian. Room permite definir índices y relaciones entre entidades, lo que mejora la eficiencia de las consultas y el manejo de datos relacionados, facilitando operaciones complejas.  Room ayuda a manejar diferentes versiones de la base de datos, lo que es crucial cuando se implementan nuevas características o cambios en el modelo de datos.
 
 
-
+![Screenshot 2024-11-30 at 10 02 43 PM](https://github.com/user-attachments/assets/19d31754-a98e-446a-baaf-a4720f82a061)
 
