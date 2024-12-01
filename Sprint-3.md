@@ -109,13 +109,16 @@ Enlace a MIRO: [https://miro.com/welcomeonboard/dVRJbDFYdUpvbndtdnZBVDVzdTRTVjU0
 
 
 ## Estrategia de pruebas
- * Documento de Estrategia de pruebas y resultados obtenidos: (DOCUMENTO EN CONSTRUCCIÓN)  
-[Sprint3_Pruebas_Vinilos_Grupo4.pdf](https://github.com/user-attachments/files/17891397/Sprint3_Pruebas_Vinilos_Grupo4.pdf)
+ * Documento de Estrategia de pruebas y resultados obtenidos: 
+[Sprint3_Pruebas_Vinilos_Grupo4.pdf](https://github.com/user-attachments/files/17967741/Sprint3_Pruebas_Vinilos_Grupo4.pdf)
+
 
 
  * Documento Inventario de pruebas manuales exploratorias Sprint 3: 
+[Inventario Pruebas Manuales Sprint 3.xlsx](https://github.com/user-attachments/files/17967739/Inventario.Pruebas.Manuales.Sprint.3.xlsx)
 
- * Enlace OneDrive Documento Inventario de pruebas manuales exploratorias Sprint 3:
+
+ * Enlace OneDrive Documento Inventario de pruebas manuales exploratorias Sprint 3: https://uniandes-my.sharepoint.com/:x:/g/personal/p_diazp_uniandes_edu_co/EbUh_i6RjZhOiotlZ-T25hkBB6xzPSkWMxVw6hn9kVeOTg?e=aSmw1f
 
 
 ## Microoptimizaciones Sprint 3
